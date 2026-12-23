@@ -12,7 +12,7 @@ detail : /biinii/:number
 list --> detail:呼び名を押す
 detail --> list:一覧に戻るを押す
 
-%% 新規登録（元の「？」を埋めた部分）
+%% 新規登録
 create : /biinii/create
 save : POST /biinii
 list --> create:追加を押す
@@ -20,7 +20,7 @@ create --> save:登録を押す
 create --> list:一覧に戻るを押す
 save --> list:一覧へリダイレクト
 
-%% 編集・更新（追記）
+%% 編集・更新
 edit : /biinii/edit/:number
 update : POST /biinii/update/:number
 detail --> edit:編集を押す
@@ -28,7 +28,7 @@ edit --> update:更新を押す
 edit --> list:一覧に戻るを押す
 update --> list:一覧へリダイレクト
 
-%% 削除（追記）
+%% 削除
 confirm : /biinii/delete/:number
 remove : POST /biinii/delete/:number
 detail --> confirm:削除を押す

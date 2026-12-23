@@ -1,3 +1,4 @@
+"use strict";
 const addbutton = document.querySelector('#add');
 const display = document.querySelector('#answer');
 

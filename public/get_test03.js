@@ -1,3 +1,4 @@
+"use strict";
 const addbutton = document.querySelector('#add');
 const value1 = document.querySelector('#value1');
 const value2 = document.querySelector('#value2');
