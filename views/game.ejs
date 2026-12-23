@@ -1,0 +1,22 @@
+<!Doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>ゲーム</title>
+</head>
+<body>
+  <h2>ゲームの一覧</h2>
+  <table>
+    <tr><th>ID</th><th>ゲーム名</th><th>ジャンル</th></tr>
+      <%# number は配列の位置（0から始まる）．id とは別の値 %>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.id %></td>
+        <td><a href="/game/<%= number %>"><%= row.name %></a></td>
+        <td><%= row.genre %></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+  <a href="/game/create">追加</a>
+</body>
+</html>

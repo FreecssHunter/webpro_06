@@ -1,0 +1,23 @@
+<!Doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>呼び名</td><td><%= data.name %></td></tr>
+    <tr><td>見た目</td><td><%= data.look %></td></tr>
+    <tr><td>生地の厚さ</td><td><%= data.thickness %></td></tr>
+    <tr><td>かぶり心地</td><td><%= data.comfort %></td></tr>
+    <tr><td>生地の硬さ</td><td><%= data.hardness %></td></tr>
+  </table>
+  <a href="/biinii/edit/<%= id %>">編集</a>
+  <%# 変更点：削除の確認ページへのリンクを追加 %>
+  <a href="/biinii/delete/<%= id %>">削除</a>
+  <a href="/biinii">一覧に戻る</a>
+</body>
+</html>

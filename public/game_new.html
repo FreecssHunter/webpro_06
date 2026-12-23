@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <h2>ゲームの新規登録</h2>
+    <!-- ID は app9.js が自動で付けるので入力欄はない -->
+    <form action="/game" method="POST">
+        <input type="text" name="name" id="name" required>
+        <label for="name">ゲーム名</label><br>
+        <input type="text" name="genre" id="genre" required>
+        <label for="genre">ジャンル</label><br>
+        <input type="text" name="hardware" id="hardware" required>
+        <label for="hardware">機種</label><br>
+        <input type="text" name="howto" id="howto" required>
+        <label for="howto">遊び方</label><br>
+        <input type="text" name="fun" id="fun" required>
+        <label for="fun">楽しいところ</label><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/game">一覧に戻る</a>
+</body>
+</html>

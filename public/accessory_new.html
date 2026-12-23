@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <h2>アクセサリーの新規登録</h2>
+    <!-- ID は app9.js が自動で付けるので入力欄はない -->
+    <form action="/accessory" method="POST">
+        <input type="text" name="name" id="name" required>
+        <label for="name">呼び名</label><br>
+        <input type="text" name="kind" id="kind" required>
+        <label for="kind">種類</label><br>
+        <input type="text" name="material" id="material" required>
+        <label for="material">素材</label><br>
+        <input type="text" name="color" id="color" required>
+        <label for="color">色</label><br>
+        <input type="text" name="clothes" id="clothes" required>
+        <label for="clothes">合わせる服</label><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/accessory">一覧に戻る</a>
+</body>
+</html>

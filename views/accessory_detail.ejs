@@ -1,0 +1,23 @@
+<!Doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>呼び名</td><td><%= data.name %></td></tr>
+    <tr><td>種類</td><td><%= data.kind %></td></tr>
+    <tr><td>素材</td><td><%= data.material %></td></tr>
+    <tr><td>色</td><td><%= data.color %></td></tr>
+    <tr><td>合わせる服</td><td><%= data.clothes %></td></tr>
+  </table>
+  <a href="/accessory/edit/<%= id %>">編集</a>
+  <%# 変更点：削除の確認ページへのリンクを追加 %>
+  <a href="/accessory/delete/<%= id %>">削除</a>
+  <a href="/accessory">一覧に戻る</a>
+</body>
+</html>

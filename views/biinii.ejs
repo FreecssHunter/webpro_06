@@ -1,0 +1,22 @@
+<!Doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>ビーニー</title>
+</head>
+<body>
+  <h2>ビーニーの一覧</h2>
+  <table>
+    <tr><th>ID</th><th>呼び名</th><th>見た目</th></tr>
+      <%# number は配列の位置（0から始まる）．id とは別の値 %>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.id %></td>
+        <td><a href="/biinii/<%= number %>"><%= row.name %></a></td>
+        <td><%= row.look %></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+  <a href="/biinii/create">追加</a>
+</body>
+</html>

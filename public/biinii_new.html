@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <h2>ビーニーの新規登録</h2>
+    <!-- ID は app9.js が自動で付けるので入力欄はない -->
+    <form action="/biinii" method="POST">
+        <input type="text" name="name" id="name" required>
+        <label for="name">呼び名</label><br>
+        <input type="text" name="look" id="look" required>
+        <label for="look">見た目</label><br>
+        <input type="text" name="thickness" id="thickness" required>
+        <label for="thickness">生地の厚さ</label><br>
+        <input type="text" name="comfort" id="comfort" required>
+        <label for="comfort">かぶり心地</label><br>
+        <input type="text" name="hardness" id="hardness" required>
+        <label for="hardness">生地の硬さ</label><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/biinii">一覧に戻る</a>
+</body>
+</html>

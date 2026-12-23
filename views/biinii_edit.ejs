@@ -1,0 +1,25 @@
+<!Doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <%# 変更点：見本の data.id - 1 は削除後にずれるため，URLの番号（id）をそのまま使う %>
+  <form action="/biinii/update/<%= id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <%# 変更点：ID は変更させないので表示だけにする %>
+      <tr><td>ID</td><td><%= data.id %></td></tr>
+      <tr><td>呼び名</td><td><input type="text" name="name" value="<%= data.name %>" required></td></tr>
+      <tr><td>見た目</td><td><input type="text" name="look" value="<%= data.look %>" required></td></tr>
+      <tr><td>生地の厚さ</td><td><input type="text" name="thickness" value="<%= data.thickness %>" required></td></tr>
+      <tr><td>かぶり心地</td><td><input type="text" name="comfort" value="<%= data.comfort %>" required></td></tr>
+      <tr><td>生地の硬さ</td><td><input type="text" name="hardness" value="<%= data.hardness %>" required></td></tr>
+    </table>
+    <input type="submit" value="更新">
+  </form>
+  <a href="/biinii">一覧に戻る</a>
+</body>
+</html>
